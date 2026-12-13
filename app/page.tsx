@@ -25,6 +25,19 @@ import {
   safetyMessage,
 } from "./data";
 import { locationFor } from "./locations";
+
+function Disclaimer() {
+  return (
+    <p className="disclaimer">
+      <strong>Prototype disclaimer</strong>
+      This prototype has not been fully validated. We know of no errors in the
+      recommendations, but some may have gone undetected. Use them at your own
+      discretion and with guidance from a qualified medical or traditional
+      Chinese medicine (TCM) practitioner.
+    </p>
+  );
+}
+
 function Logo() {
   return (
     <svg
@@ -391,6 +404,7 @@ export default function Home() {
               {notice && <p className="note">{notice}</p>}
               {result.sources.length > 0 && (
                 <div className="recipe">
+                  <Disclaimer />
                   <p className="caution">
                     If pregnant or at risk of bleeding, consult your clinician
                     first.
@@ -545,6 +559,7 @@ export default function Home() {
                   ))}
                 </div>
                 {browseButton}
+                <Disclaimer />
               </form>
               <button
                 className="panel spotlight"
