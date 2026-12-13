@@ -18,9 +18,13 @@ export const points = data.points.filter((p) =>
   channels.some(([id]) => id === p.meridian),
 );
 export type Point = (typeof points)[number];
-export const getPoint = (code: string) => points.find((p) => p.code === code)!;
+export const getPoint = (code: string, side = "L") =>
+  points.find((p) => p.code === code && p.side === side)!;
 export const guides = recipes.map((g) => ({
   ...g,
+  steps: ["L", "R"].flatMap((side) =>
+    g.codes.map((code) => getPoint(code, side)),
+  ),
   pattern: new RegExp(g.pattern),
 }));
 export const queryLimit = 400;

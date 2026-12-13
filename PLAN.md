@@ -50,3 +50,8 @@ Automated tests use mocked OpenAI responses. A separate live lookup with synthet
 
 - [x] Step through each multi-point recipe in its own order and focus the 3D viewer.
 - [x] Verify previous, next, side switching, exit, finish and single-point behavior on desktop and mobile.
+
+## Bilateral walkthrough
+
+- [x] Visit every recipe point on the left, then the right, including single-point guides. Explain the suggested order.
+- [x] Verify both passes for all recipes, desktop and mobile navigation, type checks and production build.

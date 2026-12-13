@@ -85,7 +85,7 @@ export default function Home() {
     [filter, setFilter] = useState("");
   const [walkthrough, setWalkthrough] = useState<(typeof guides)[number]>();
   const stepIndex =
-    point && walkthrough ? walkthrough.codes.indexOf(point.code) : -1;
+    point && walkthrough ? walkthrough.steps.indexOf(point) : -1;
   const [available, setAvailable] = useState(false);
   const [useAI, setUseAI] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -181,22 +181,11 @@ export default function Home() {
     setPoint(p);
   }, []);
   function moveStep(index: number) {
-    if (!walkthrough || !point) return;
-    const code = walkthrough.codes[index];
-    select(
-      points.find((p) => p.code === code && p.side === point.side)!,
-      walkthrough,
-    );
+    if (walkthrough) select(walkthrough.steps[index], walkthrough);
   }
   function returnToGuide(finished = false) {
     if (finished && walkthrough)
-      setNotice(
-        "Completed " +
-          walkthrough.label +
-          " · " +
-          walkthrough.codes.length +
-          " points",
-      );
+      setNotice(`Completed ${walkthrough.label} · both sides`);
     setPoint(undefined);
     setActive("");
     setWalkthrough(undefined);
@@ -308,19 +297,20 @@ export default function Home() {
                   <div>
                     <strong>{walkthrough.label}</strong>
                     <span>
-                      Point {stepIndex + 1} of {walkthrough.codes.length}
+                      Step {stepIndex + 1} of {walkthrough.steps.length}
                     </span>
                   </div>
                   <div className="track" aria-hidden="true">
-                    {walkthrough.codes.map((code, i) => (
+                    {walkthrough.steps.map((step, i) => (
                       <span
-                        key={code}
+                        key={step.id}
                         className={i <= stepIndex ? "done" : ""}
                       />
                     ))}
                   </div>
                   <span className="spoken">
-                    {point.name_pinyin} {point.code}
+                    {point.name_pinyin} {point.code},{" "}
+                    {point.side === "L" ? "left" : "right"} side
                   </span>
                 </div>
               )}
@@ -333,19 +323,16 @@ export default function Home() {
               </p>
               <h3>How to locate</h3>
               <p>{locationFor(point)}</p>
-              <button
-                className={walkthrough ? "side-switch" : "primary"}
-                onClick={() =>
-                  select(
-                    points.find(
-                      (p) => p.code === point.code && p.side !== point.side,
-                    )!,
-                    walkthrough,
-                  )
-                }
-              >
-                Show opposite side <ScanLine size={18} />
-              </button>
+              {!walkthrough && (
+                <button
+                  className="primary"
+                  onClick={() =>
+                    select(getPoint(point.code, point.side === "L" ? "R" : "L"))
+                  }
+                >
+                  Show opposite side <ScanLine size={18} />
+                </button>
+              )}
               {walkthrough && (
                 <>
                   <p className="technique">
@@ -360,7 +347,7 @@ export default function Home() {
                       <ArrowLeft size={16} />
                       Previous
                     </button>
-                    {stepIndex === walkthrough.codes.length - 1 ? (
+                    {stepIndex === walkthrough.steps.length - 1 ? (
                       <button
                         className="primary"
                         onClick={() => returnToGuide(true)}
@@ -372,7 +359,10 @@ export default function Home() {
                         className="primary"
                         onClick={() => moveStep(stepIndex + 1)}
                       >
-                        Next <ArrowRight size={16} />
+                        {stepIndex + 1 === walkthrough.codes.length
+                          ? "Start right side"
+                          : "Next"}{" "}
+                        <ArrowRight size={16} />
                       </button>
                     )}
                   </div>
@@ -407,6 +397,11 @@ export default function Home() {
                     {result.codes.includes("LI4") &&
                       " Avoid LI4 during pregnancy."}
                   </p>
+                  <p>
+                    The walkthrough suggests following the points on your left
+                    side, then repeating on your right. Follow any specific side
+                    instructions from your clinician.
+                  </p>
                   {result.sources.map((g) => (
                     <article key={g.id}>
                       {result.sources.length > 1 && <h3>{g.label}</h3>}
@@ -426,15 +421,14 @@ export default function Home() {
                           NHS guidance
                         </a>
                       )}
-                      {g.codes.length > 1 && (
-                        <button
-                          className="primary"
-                          onClick={() => select(getPoint(g.codes[0]), g)}
-                        >
-                          Start guide · {g.codes.length} points{" "}
-                          <ArrowRight size={16} />
-                        </button>
-                      )}
+
+                      <button
+                        className="primary"
+                        onClick={() => select(g.steps[0], g)}
+                      >
+                        Start guide · {g.steps.length} steps{" "}
+                        <ArrowRight size={16} />
+                      </button>
                     </article>
                   ))}
                   <h3>
@@ -633,9 +627,9 @@ export default function Home() {
         </p>
         <h3>Guided recipes</h3>
         <p>
-          Choose Start guide on any multi-point recipe. Use Next or Previous to
-          focus the model on each point. Show opposite side keeps your place in
-          the sequence.
+          Choose Start guide to visit each point on your left side. Select Start
+          right side to repeat the same points on your right. Previous goes back
+          one step.
         </p>
         <h3>Body models</h3>
         <p>
