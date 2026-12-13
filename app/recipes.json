@@ -1,0 +1,356 @@
+[
+  {
+    "id": "headache",
+    "label": "Headache",
+    "category": "Head and face",
+    "pattern": "\\b(?:head ?aches?|migraines?|head (hurts|pain|aches?)|tension in my head)\\b",
+    "codes": ["LI4"],
+    "tip": "Relax your thumb and index finger. Use small circles on the back of the hand.",
+    "caution": "Seek medical advice for new or changing headaches.",
+    "url": "https://www.mskcc.org/cancer-care/patient-education/video/acupressure-headache"
+  },
+  {
+    "id": "stress",
+    "label": "Stress",
+    "category": "Rest and mood",
+    "pattern": "\\b(?:stress(?:ed|ful)?|anxi(?:ety|ous|ously)|nervous(?:ness)?|overwhelmed|worr(?:y|ied|ying))\\b",
+    "codes": ["HT7", "PC6"],
+    "tip": "Rest one forearm palm up. Start at the wrist crease, then move up the forearm.",
+    "caution": "Avoid pressure that causes tingling in the fingers.",
+    "url": "https://healthonline.washington.edu/sites/default/files/record_pdfs/Acupressure-Anxiety.pdf"
+  },
+  {
+    "id": "nausea",
+    "label": "Nausea",
+    "category": "Digestion",
+    "pattern": "\\b(?:nause\\w*|queasy|vomit\\w*|throw(?:ing)? up|feel(?:ing)? sick|motion sickness|car ?sick\\w*|sea ?sick\\w*)\\b",
+    "codes": ["PC6"],
+    "tip": "Support the wrist and make small circles with the opposite thumb between the forearm tendons.",
+    "caution": "Seek care if you cannot keep fluids down.",
+    "url": "https://www.mskcc.org/cancer-care/patient-education/video/acupressure-nausea"
+  },
+  {
+    "id": "sleep",
+    "label": "Sleep",
+    "category": "Rest and mood",
+    "pattern": "\\b(?:insomnia|sleep|sleepless(?:ness)?|(?:cant|cannot|trouble|difficulty|problems?) (?:falling |staying |getting to )?(?:asleep|sleeping)|waking up|lie awake|wide awake|tossing and turning)\\b",
+    "codes": ["HT7", "KI1"],
+    "tip": "While seated, start at the inner wrist, then gently massage the hollow under the foot.",
+    "caution": "Skip the sole if you have reduced sensation in your feet.",
+    "url": "https://www.chop.edu/health-resources/using-acupressure-to-improve-sleep"
+  },
+  {
+    "id": "diarrhea",
+    "label": "Diarrhea",
+    "category": "Digestion",
+    "pattern": "\\b(?:diarrh(?:o)?ea|loose stools?|the runs)\\b",
+    "codes": ["ST36", "SP9", "SP6"],
+    "tip": "Sit with both feet supported. Begin outside the shin, then move to the inner leg and ankle.",
+    "caution": "Prioritize fluids. Seek care for dehydration or persistent diarrhea.",
+    "url": "https://www.takingcharge.csh.umn.edu/acupressure-sequences-diarrhea"
+  },
+  {
+    "id": "erectile-dysfunction",
+    "label": "Erectile dysfunction",
+    "category": "Sexual health",
+    "pattern": "\\b(?:erectile (?:dysfunction|disfunction|problems?|difficulties)|e ?d|impoten(?:ce|t)|erections? (?:issues?|problems?|trouble|difficulties|goes away|doesnt last|dont last|fades?)|(?:weak|soft|losing|lose|lost|no|poor|inconsistent) (?:my |an? )?erections?|(?:cant|cannot|unable to|trouble|difficulty|difficulties|hard time|hard to|struggle to|struggling to|problems?)(?: [a-z]+){0,6} (?:erections?|it up|stay hard|get hard|staying hard|getting hard|stay erect|get erect)|go soft during sex)\\b",
+    "codes": ["HT7", "LR3", "KI3", "SP6", "ST36"],
+    "tip": "Start at the wrist, then work across the foot, inner ankle and lower leg. Use gentle circles only.",
+    "caution": "If erection problems recur, see a clinician or sexual health clinic.",
+    "url": "https://www.healthline.com/health/erectile-dysfunction/acupressure-points",
+    "evidence": "These are traditional points. Acupressure has not been established as a treatment for erectile dysfunction.",
+    "careUrl": "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/"
+  },
+  {
+    "id": "low-libido",
+    "label": "Low libido",
+    "category": "Sexual health",
+    "pattern": "\\b(?:(?:low|lower|decreased|no|poor|less|reduced|loss of|lost|little|absent|lack of|diminished|declining|drop in|lowered|missing|decrease in)(?: my| all| sexual| any| in| very){0,2} (?:sex drive|libido|desire|interest in sex|interest in intimacy)|(?:sex drive|libido|sexual desire) (?:is |has |has been |is very )?(?:low|gone|dropped|decreased|disappeared|declined|down|reduced|nonexistent|lower)|(?:dont|do not|no longer) (?:want|feel like having) sex|(?:not interested in|no desire for|dont feel like) sex|hypoactive sexual desire|low sexual interest)\\b",
+    "codes": ["PC6", "SP6"],
+    "tip": "Rest your arm palm up for the forearm point. Then sit comfortably to reach the inner shin.",
+    "caution": "Discuss bothersome changes with a clinician. Ask your prescriber before changing medication.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39722642/",
+    "evidence": "One trial studied these points in women taking SSRI antidepressants. Its findings may not apply to other people or causes of low desire.",
+    "careUrl": "https://www.nhs.uk/symptoms/loss-of-libido/"
+  },
+  {
+    "id": "forehead-headache",
+    "label": "Forehead headache",
+    "category": "Head and face",
+    "pattern": "\\b(?:frontal (?:pain|headaches?)|forehead (?:aches?|hurts|pain|pressure|headaches?)|(?:pain|pressure|ache|headache) (?:in|across|at|on) (?:the |my )?(?:forehead|front of (?:my |the )?head))\\b",
+    "codes": ["LI4", "GB20", "BL2"],
+    "tip": "Start at the hand, then the base of the skull. Use a light touch at the inner end of the eyebrow.",
+    "caution": "Stay on the brow bone. Never press the eye.",
+    "url": "https://www.takingcharge.csh.umn.edu/acupressure-sequences-frontal-headaches"
+  },
+  {
+    "id": "temple-headache",
+    "label": "Temple headache",
+    "category": "Head and face",
+    "pattern": "\\b(?:temporal headache|temple headaches?|(?:pain|pressure|ache|headache) (?:at|around|in|near) (?:my |the )?temples?|temples? (?:hurt|ache|throb|pain)\\w*)\\b",
+    "codes": ["LI4", "GB20", "GB41"],
+    "tip": "Begin at the hand and base of the skull. Finish on top of the foot.",
+    "caution": "Use light contact only at the back of the head. Get new temple pain assessed.",
+    "url": "https://www.takingcharge.csh.umn.edu/acupressure-sequences-temporal-headaches"
+  },
+  {
+    "id": "occipital-headache",
+    "label": "Headache at the back of the head",
+    "category": "Head and face",
+    "pattern": "\\b(?:occipital (?:pain|headaches?)|back of (?:my |the )?head|base of (?:my |the )?skull)\\b",
+    "codes": ["LI4", "GB20", "SI3"],
+    "tip": "Start on the hand. Touch the hollows below the skull lightly and finish along the little-finger edge of the hand.",
+    "caution": "Avoid the front and sides of the neck. Seek care after any head injury.",
+    "url": "https://www.takingcharge.csh.umn.edu/acupressure-sequences-occipital-headaches"
+  },
+  {
+    "id": "one-sided-headache",
+    "label": "One-sided headache",
+    "category": "Head and face",
+    "pattern": "\\b(?:one sided (?:headaches?|migraines?)|(?:left|right|one) side of (?:my |the )?head|headache on (?:my |the )?(?:left|right|one) side)\\b",
+    "codes": ["LI4", "GB20", "TE3", "GB41"],
+    "tip": "Move from the hand to the base of the skull, then to the back of the hand and top of the foot.",
+    "caution": "Use light contact below the skull. Seek care for a new or unfamiliar headache.",
+    "url": "https://www.takingcharge.csh.umn.edu/acupressure-sequences-one-sided-headaches"
+  },
+  {
+    "id": "fatigue",
+    "label": "Fatigue",
+    "category": "Rest and mood",
+    "pattern": "\\b(?:fatigue\\w*|tired(?:ness)?|exhaust(?:ion|ed)|low energy|no energy|worn out)\\b",
+    "codes": ["BL23", "ST36", "KI3"],
+    "tip": "Rest your hands beside the lower spine. Continue near the shin and inner ankle.",
+    "caution": "Avoid pressing directly on the spine. Get persistent tiredness checked.",
+    "url": "https://www.takingcharge.csh.umn.edu/acupressure-sequences-fatigue"
+  },
+  {
+    "id": "low-mood",
+    "label": "Low mood",
+    "category": "Rest and mood",
+    "pattern": "\\b(?:low mood|depress(?:ed|ion)|feeling down|feel down|feeling sad)\\b",
+    "codes": ["LI4", "HT7", "PC6", "SP6", "LR3"],
+    "tip": "Try a quiet seated routine from the hand and wrist down to the inner leg and foot.",
+    "caution": "Use this for comfort only. Seek professional support if low mood persists or interferes with daily life.",
+    "url": "https://www.takingcharge.csh.umn.edu/acupressure-sequences-mental-health"
+  },
+  {
+    "id": "constipation",
+    "label": "Constipation",
+    "category": "Digestion",
+    "pattern": "\\b(?:constipat\\w*|hard stools?|cant poop|infrequent bowel movements?|trouble passing stool)\\b",
+    "codes": ["LI4", "LI11", "TE6"],
+    "tip": "Start on the hand, bend the elbow to find the outer crease, then move to the back of the forearm.",
+    "caution": "Seek care for persistent symptoms, vomiting or inability to pass gas.",
+    "url": "https://www.takingcharge.csh.umn.edu/acupressure-sequences-constipation"
+  },
+  {
+    "id": "abdominal-discomfort",
+    "label": "Abdominal discomfort",
+    "category": "Digestion",
+    "pattern": "\\b(?:(?:belly|stomach|abdominal|tummy) ?(?:ache|pain|cramps?|discomfort)|(?:stomach|belly) hurts)\\b",
+    "codes": ["PC6", "ST36"],
+    "tip": "Use the inner forearm and outer shin for familiar, mild discomfort. Leave the abdomen untouched.",
+    "caution": "Get new, localized or worsening abdominal pain assessed promptly.",
+    "url": "https://www.takingcharge.csh.umn.edu/acupressure-sequences-abdominal-pain"
+  },
+  {
+    "id": "gas-and-bloating",
+    "label": "Gas and bloating",
+    "category": "Digestion",
+    "pattern": "\\b(?:bloat\\w*|gas(?:sy)?|flatulence|trapped wind|distended belly)\\b",
+    "codes": ["ST36", "SP6"],
+    "tip": "Try the outer shin first, then the inner lower leg. Keep the muscles relaxed.",
+    "caution": "Skip massage and seek care for painful swelling or vomiting.",
+    "url": "https://www.healthline.com/health/acupressure-points-for-gas"
+  },
+  {
+    "id": "jaw-tension",
+    "label": "Jaw tension",
+    "category": "Head and face",
+    "pattern": "\\b(?:tmj|tmd|(?:jaw|jaws) (?:pain|aches?|hurts|tightness|tension|clenching)|(?:clench\\w*|tight|sore|stiff) (?:my )?jaw|grinding (?:my )?teeth)\\b",
+    "codes": ["LI4", "GB20"],
+    "tip": "Let your teeth separate. Relax the hand, then gently touch the back of the head below the skull.",
+    "caution": "Do not force the jaw open. See a dentist if pain continues or the jaw locks.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "toothache",
+    "label": "Toothache",
+    "category": "Head and face",
+    "pattern": "\\b(?:tooth ?aches?|tooth pain|teeth hurt|dental pain)\\b",
+    "codes": ["LI4", "ST6"],
+    "tip": "Begin at the hand. If comfortable, lightly touch the relaxed jaw muscle from outside the mouth.",
+    "caution": "Arrange dental care. Avoid swollen areas and seek urgent care for facial swelling or fever.",
+    "url": "https://www.healthline.com/health/pressure-point-for-toothache"
+  },
+  {
+    "id": "eye-strain",
+    "label": "Eye strain",
+    "category": "Head and face",
+    "pattern": "\\b(?:eye ?strain|tired eyes|screen fatigue|strained eyes)\\b",
+    "codes": ["TE23"],
+    "tip": "Rest your gaze. Use a light fingertip at the outer end of the eyebrow.",
+    "caution": "Never press the eyelid or eyeball. Eye pain or changes in vision need prompt evaluation.",
+    "url": "https://www.healthline.com/health/acupressure-points-for-eyes"
+  },
+  {
+    "id": "sinus-pressure",
+    "label": "Sinus pressure",
+    "category": "Nose and ears",
+    "pattern": "\\b(?:sinus(?:es|itis)?|(?:stuffy|blocked|congested) nose|nasal congestion)\\b",
+    "codes": ["LI20", "SI18", "LI4"],
+    "tip": "Touch beside the nostrils and below the cheekbones, then move to the hand.",
+    "caution": "Avoid the eyes and inflamed areas. Seek care for facial swelling.",
+    "url": "https://www.healthline.com/health/pressure-points-for-sinus"
+  },
+  {
+    "id": "ear-pressure",
+    "label": "Ear pressure",
+    "category": "Nose and ears",
+    "pattern": "\\b(?:(?:blocked|plugged|clogged|full) ears?|ear (?:pressure|fullness|congestion)|pressure in (?:my |the )?ears?)\\b",
+    "codes": ["TE21", "LI4"],
+    "tip": "Lightly touch in front of the ear, then move to the hand.",
+    "caution": "Stay outside the ear canal. Seek care for hearing changes, pain or drainage.",
+    "url": "https://www.healthline.com/health/pressure-points-for-ears"
+  },
+  {
+    "id": "nasal-allergies",
+    "label": "Nasal allergies",
+    "category": "Nose and ears",
+    "pattern": "\\b(?:hay fever|allergic rhinitis|nasal allerg\\w*|seasonal allerg\\w*|pollen allergy)\\b",
+    "codes": ["LI20", "LI4"],
+    "tip": "Touch the smile crease by each nostril and finish at the hand.",
+    "caution": "Keep the nostrils clear and skip irritated skin. Continue prescribed allergy care.",
+    "url": "https://www.healthline.com/health/pressure-points-for-sinus"
+  },
+  {
+    "id": "neck-stiffness",
+    "label": "Neck stiffness",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:(?:stiff|tight|sore|aching) neck|neck (?:pain|strain|ache|aches|hurts|tension|tightness|stiffness))\\b",
+    "codes": ["GB20", "GB21"],
+    "tip": "Support your elbows. Use a light touch below the skull, then gently knead the shoulder muscle.",
+    "caution": "Stay away from the front and sides of the neck. Do not massage after injury or with fever.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "shoulder-tension",
+    "label": "Shoulder tension",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:shoulders? (?:pain|tension|ache|aches|hurt|hurts|stiffness|are tight|tightness)|(?:stiff|tight|tense|sore|aching) shoulders?)\\b",
+    "codes": ["SI11", "GB21"],
+    "tip": "Rest your arm and reach across to the shoulder blade if comfortable. Finish on top of the shoulder.",
+    "caution": "Skip any point that requires straining. Avoid an injured or swollen joint.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "lower-back-pain",
+    "label": "Lower back pain",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:(?:lower |low )?back ?(?:pain|ache|strain|tension|stiffness)|(?:lower )?back hurts|lumbar pain|sore back)\\b",
+    "codes": ["BL23", "GB30"],
+    "tip": "Place your hands to either side of the waist and then on the outer buttock. Use light circles.",
+    "caution": "Avoid the spine. New loss of bladder or bowel control needs emergency care.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "hip-pain",
+    "label": "Hip pain",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:hips? (?:pain|aches?|hurts?|stiffness)|(?:sore|stiff|tight) hips?)\\b",
+    "codes": ["GB31", "GB30"],
+    "tip": "Start on the outer thigh and move to the muscle behind the outer hip.",
+    "caution": "Avoid direct pressure on bone. Skip massage after a fall.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "knee-pain",
+    "label": "Knee pain",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:knees? (?:pain|aches?|hurts?|stiffness|arthritis|osteoarthritis)|(?:sore|stiff|aching) knees?|arthritis in (?:my |the )?knees?)\\b",
+    "codes": ["SP9", "ST36"],
+    "tip": "Sit with the knee supported. Try the inner and outer lower leg below the joint.",
+    "caution": "Avoid the back of the knee and any hot, swollen or recently injured area.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "ankle-discomfort",
+    "label": "Ankle discomfort",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:ankles? (?:discomfort|pain|aches?|hurts?|stiffness)|(?:sore|stiff) ankles?)\\b",
+    "codes": ["KI3", "BL60", "ST41"],
+    "tip": "Rest your foot. Move from the inner ankle to the outer ankle and front crease.",
+    "caution": "Use very light contact around tendons. Skip massage for a sprain or swelling.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "plantar-fasciitis",
+    "label": "Plantar fasciitis",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:plantar fasciitis|heel pain|sore heels?|arch pain|foot arch aches)\\b",
+    "codes": ["KI3", "BL60", "ST41"],
+    "tip": "Sit down and support the heel. Work around the ankle without pressing the painful sole.",
+    "caution": "Avoid damaged skin and areas with reduced sensation.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "wrist-pain",
+    "label": "Wrist pain",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:wrists? (?:pain|aches?|hurts?|strain|stiffness)|(?:sore|stiff) wrists?)\\b",
+    "codes": ["PC6", "LI11"],
+    "tip": "Support the forearm. Begin above the wrist crease and finish near the outer elbow.",
+    "caution": "Stop for tingling or shooting pain. Avoid recent injuries.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "elbow-pain",
+    "label": "Elbow pain",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:elbows? (?:pain|aches?|hurts?|stiffness)|(?:sore|stiff|tennis|golfers) elbows?)\\b",
+    "codes": ["LI11"],
+    "tip": "Bend the elbow and relax the forearm. Use a light circular motion near the outer crease.",
+    "caution": "Avoid pressing on the bony tip or a swollen joint.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "calf-cramps",
+    "label": "Calf cramps",
+    "category": "Muscles and joints",
+    "pattern": "\\b(?:(?:calf|leg|muscle) cramps?|charley horse|cramp in (?:my |the )?calf)\\b",
+    "codes": ["BL57"],
+    "tip": "For a familiar cramp that has settled, relax the calf and use light fingertip contact.",
+    "caution": "Do not massage a warm, swollen or unusually painful calf. Seek urgent care.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "period-cramps",
+    "label": "Period cramps",
+    "category": "Period and bladder",
+    "pattern": "\\b(?:(?:period|menstrual) (?:pain|cramps?)|painful periods?|dysmenorrhea)\\b",
+    "codes": ["LI4", "ST36", "SP6"],
+    "tip": "Start at the hand, then work on the outer shin and inner lower leg while seated.",
+    "caution": "A trial studied these points in adolescents with primary menstrual pain. Have unusual pain or bleeding assessed.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12224516/"
+  },
+  {
+    "id": "premenstrual-symptoms",
+    "label": "Premenstrual symptoms",
+    "category": "Period and bladder",
+    "pattern": "\\b(?:pms|pre ?menstrual (?:symptoms|syndrome|tension))\\b",
+    "codes": ["SP6", "LR3", "LI4"],
+    "tip": "Start at the lower leg, move to the top of the foot and finish at the hand.",
+    "caution": "Ask a clinician about symptoms that disrupt your daily life.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  },
+  {
+    "id": "overactive-bladder",
+    "label": "Overactive bladder",
+    "category": "Period and bladder",
+    "pattern": "\\b(?:overactive bladder|urinary urgency|frequent urination|urge to urinate|frequent urge to pee)\\b",
+    "codes": ["KI3", "SP6"],
+    "tip": "Rest the leg and lightly touch the inner ankle, then the inside of the lower leg.",
+    "caution": "Seek assessment for new symptoms, burning, fever or pain. Inability to urinate needs urgent care.",
+    "url": "https://mydoctor.kaiserpermanente.org/ncal/Images/acupressure%203page%206.21.13%20ADA_tcm75-686616.pdf"
+  }
+]
