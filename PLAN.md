@@ -55,3 +55,8 @@ Automated tests use mocked OpenAI responses. A separate live lookup with synthet
 
 - [x] Visit every recipe point on the left, then the right, including single-point guides. Explain the suggested order.
 - [x] Verify both passes for all recipes, desktop and mobile navigation, type checks and production build.
+
+## Prototype disclaimer
+
+- [x] Show the validation limits and practitioner guidance before search and above recommendations.
+- [x] Check desktop and mobile visibility, unit tests, TypeScript and production build.

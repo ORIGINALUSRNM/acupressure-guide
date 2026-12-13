@@ -53,10 +53,15 @@ test("drag, zoom, reset and select LU1 on the body", async ({ page }) => {
   await expect(page.locator(".detail")).toContainText("LU1");
 });
 test("typed symptoms, results, safety and empty matches", async ({ page }) => {
+  const disclaimer = page.getByText("Prototype disclaimer");
+  await expect(disclaimer).toBeVisible();
   const box = page.getByLabel("Describe symptoms");
   await expect(page.getByText("Find points")).toBeDisabled();
   await box.fill("I feel anxious and nauseous");
   await page.getByText("Find points").click();
+  await expect(page.locator(".recipe .disclaimer")).toContainText(
+    "has not been fully validated",
+  );
   await expect(page.locator(".row")).toHaveCount(2);
   await page.getByRole("button", { name: "PC6 Neiguan" }).click();
   await expect(page.locator(".detail")).toContainText("three fingers");
@@ -88,6 +93,9 @@ test("mobile browsing and search", async ({ page }) => {
   });
   expect(await page.evaluate(() => document.body.scrollWidth)).toBe(390);
   await page.getByText("Sleep", { exact: true }).click();
+  await expect(page.locator(".recipe .disclaimer")).toContainText(
+    "traditional Chinese medicine (TCM) practitioner",
+  );
   await page.getByText("KI1").click();
   await expect(page.locator(".detail")).toContainText("sole");
   await page.getByText("Close and reset").click();
