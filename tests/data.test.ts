@@ -177,3 +177,14 @@ test("urgent symptoms suppress recipes even if the AI chose a valid guide", () =
     }
   }
 });
+
+test("each guide visits its ordered points once per side, left then right", () => {
+  for (const { codes, steps, label } of guides) {
+    assert.equal(steps.length, 2 * codes.length, label);
+    assert.equal(new Set(steps).size, steps.length, label);
+    steps.forEach((point, i) => {
+      assert.equal(point.code, codes[i % codes.length], label);
+      assert.equal(point.side, i < codes.length ? "L" : "R", label);
+    });
+  }
+});

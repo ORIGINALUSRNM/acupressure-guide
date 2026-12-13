@@ -736,11 +736,6 @@ canvas[data-zoomed="true"] {
   overflow: hidden;
   clip-path: inset(50%);
 }
-.side-switch {
-  font-size: 13px;
-  color: var(--teal);
-  padding: 8px 0;
-}
 .navigation button {
   flex: 1;
   height: 43px;

@@ -232,24 +232,39 @@ test("mobile library and urgent sexual health fallback", async ({ page }) => {
   await expect(page.getByRole("status")).toContainText("emergency");
   await expect(page.locator(".recipe")).toHaveCount(0);
 });
-test("guided steps focus the viewer and preserve the chosen side", async ({
+test("guides visit the left then right side and allow stepping back across sides", async ({
   page,
 }) => {
   const button = (name: string) =>
     page.getByRole("button", { name, exact: true });
   await button("Headache").click();
-  await expect(page.getByRole("button", { name: /Start guide/ })).toHaveCount(
-    0,
+  const start = page.getByRole("button", { name: /Start guide/ });
+  await start.click();
+  await expect(page.locator(".detail")).toContainText("Left side");
+  await button("Start right side").click();
+  await expect(page.locator(".detail")).toContainText("Right side");
+  await expect(page.locator(".detail h2")).toContainText("LI4");
+  await button("Finish").click();
+  await expect(page.locator(".results")).toContainText(
+    "Completed Headache · both sides",
   );
   await button("New search").click();
   await button("Stress").click();
-  const start = page.getByRole("button", { name: /Start guide/ });
   await start.click();
-  await expect(page.locator(".progress")).toContainText("Point 1 of 2");
+  await expect(page.locator(".progress")).toContainText("Step 1 of 4");
   await expect(button("Previous")).toBeDisabled();
   await expect(page.locator(".detail h2")).toContainText("HT7");
   await expect(page.locator("canvas")).toHaveAttribute("data-zoomed", "true");
-  await button("Show opposite side").click();
+  await button("Next").click();
+  await expect(page.locator(".detail h2")).toContainText("PC6");
+  await expect(page.locator(".detail")).toContainText("Left side");
+  await button("Start right side").click();
+  await expect(page.locator(".progress")).toContainText("Step 3 of 4");
+  await expect(page.locator(".detail h2")).toContainText("HT7");
+  await expect(page.locator(".detail")).toContainText("Right side");
+  await button("Previous").click();
+  await expect(page.locator(".detail")).toContainText("Left side");
+  await button("Start right side").click();
   await button("Next").click();
   await expect(page.locator(".detail h2")).toContainText("PC6");
   await expect(page.locator(".detail")).toContainText("Right side");
@@ -263,6 +278,8 @@ test("guided steps focus the viewer and preserve the chosen side", async ({
   await button("Back to recipe").click();
   await expect(page.locator(".results")).not.toContainText("Completed");
   await start.click();
+  await button("Next").click();
+  await button("Start right side").click();
   await button("Next").click();
   await button("Finish").click();
   await expect(page.locator(".results")).toContainText("Completed Stress");
@@ -283,8 +300,11 @@ test("mobile walkthrough follows the selected recipe in combined results", async
   await expect(page.locator(".progress")).toContainText("Sleep");
   await page.getByRole("button", { name: "Next", exact: true }).click();
   await expect(page.locator(".detail h2")).toContainText("KI1");
-  await expect(page.locator(".progress")).toContainText("Point 2 of 2");
+  await expect(page.locator(".progress")).toContainText("Step 2 of 4");
   await page.screenshot({ path: test.info().outputPath("steps-mobile.png") });
+  await page.getByRole("button", { name: "Start right side" }).click();
+  await expect(page.locator(".detail")).toContainText("Right side");
+  await expect(page.locator(".detail h2")).toContainText("HT7");
   await page.getByText("Close and reset").click();
   await expect(box).toBeVisible();
 });
